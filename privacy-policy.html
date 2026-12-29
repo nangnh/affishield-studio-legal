@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — AffiShield Studio</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #2dd4bf;
+      --orange: #fb923c;
+      --border: rgba(148, 163, 184, 0.22);
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 40px 20px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 40px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 19px;
+      color: var(--accent);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(45, 212, 191, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(45, 212, 191, 0.35);
+      margin-bottom: 14px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    code {
+      background: rgba(15, 23, 42, 0.7);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--orange);
+      font-size: 0.92em;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">100% Local-First • Zero-Cookie-Upload</div>
+    <h1>Privacy Policy — AffiShield Studio</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 29, 2026 &nbsp;|&nbsp;
+      <strong>Extension:</strong> AffiShield Studio — Shopee Affiliate VN (Chrome MV3)
+    </p>
+
+    <h2>1. Overview</h2>
+    <p>
+      AffiShield Studio ("the Extension") is a local-first browser extension designed for Shopee Affiliate Vietnam
+      creators and publishers. All calculations, link presets, watchlist checks, and CSV report analyses run
+      <strong>100% locally inside your browser</strong>.
+    </p>
+
+    <h2>2. Data We Do NOT Collect</h2>
+    <ul>
+      <li><strong>Zero-Cookie-Upload:</strong> The Extension does not request the <code>cookies</code> permission and never reads, exports, or transmits your Shopee session cookies or account credentials to any server.</li>
+      <li><strong>No External Backend or Analytics:</strong> We do not operate a tracking server, analytics SDK, or crash telemetry service. Your affiliate links, SubIDs, watchlist items, and uploaded CSV files never leave your computer.</li>
+      <li><strong>No Data Sale or Sharing:</strong> We never collect, sell, rent, or transfer personal or browsing data to any third party.</li>
+    </ul>
+
+    <h2>3. Local Storage (<code>chrome.storage.local</code>)</h2>
+    <p>The Extension uses <code>chrome.storage.local</code> solely to persist your personal workspace on your device:</p>
+    <ul>
+      <li><strong>SubID Presets &amp; Caption Templates:</strong> Custom <code>Sub_Id1</code>–<code>Sub_Id5</code> presets for 1-click Smart Link generation.</li>
+      <li><strong>Net Profit Preferences:</strong> Your service fee (~1%), MCN fee, and tax rate (TNCN/HKD) settings used by the Net Profit Overlay.</li>
+      <li><strong>Watchlist Items:</strong> Product links, baseline prices, and commission snapshots you explicitly add to detect out-of-stock or Silent-Rot commission drops.</li>
+      <li><strong>CSV &amp; S1a-HKD Dashboard:</strong> Local summaries generated offline from Shopee conversion CSV files you manually select.</li>
+    </ul>
+
+    <h2>4. Network Access &amp; Host Permissions</h2>
+    <p>
+      Host permissions are strictly scoped to <code>https://shopee.vn/*</code>, <code>https://*.shopee.vn/*</code>,
+      and <code>https://affiliate.shopee.vn/*</code> so the Extension can display the Net Profit Overlay on product pages,
+      generate official Shopee affiliate short links, and run user-initiated watchlist checks. No requests are ever sent
+      to third-party servers.
+    </p>
+
+    <h2>5. Data Deletion</h2>
+    <p>
+      You can delete any saved preset or watchlist entry directly inside the Extension popup. Uninstalling AffiShield
+      Studio from Chrome immediately removes all data stored in <code>chrome.storage.local</code>.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      For privacy questions or support, please visit
+      <a href="https://github.com/nangnh/affishield-studio" target="_blank" rel="noopener noreferrer">
+        github.com/nangnh/affishield-studio
+      </a>.
+    </p>
+  </main>
+</body>
+</html>
